@@ -1,0 +1,15 @@
+[project]
+name = "scentspace"
+version = "0.1.0"
+description = "Default template for PDM package"
+authors = [
+    {name = "xevansz", email = "minithbmatthew@gmail.com"},
+]
+dependencies = ["numpy>=2.5.5", "pandas>=3.1.2", "scikit-learn>=1.9.1", "rdkit>=2026.9.3"]
+requires-python = "==3.12.*"
+readme = "README.md"
+license = {text = "Apache 2.0"}
+
+
+[tool.pdm]
+distribution = false
