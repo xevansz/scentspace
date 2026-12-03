@@ -13,11 +13,10 @@ Python, PyTorch, RDKit, Scikit-learn, FastAPI, Streamlit.
 
 ## Development Setup
 
-Install [uv](https://docs.astral.sh/uv/) if you haven't already.
+Install pdm if you haven't already.
 
 ```bash
-uv sync --dev
-uv run python -c "import scentspace; print(scentspace.__version__)"
+pdm sync --dev
 ```
 
 ## Scientific Disclaimer

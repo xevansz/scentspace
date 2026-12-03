@@ -1,0 +1,17 @@
+How SMILES represents a molecule.
+How molecular features or embeddings are generated.
+Why you chose a particular model architecture.
+How you trained and evaluated your model.
+What your evaluation metrics mean.
+How similarity search works.
+What happens when your model makes a wrong prediction.
+How you exposed your model through an API.
+
+
+Traning molecules 4,220
+Validation molecules 543
+Test molecules 545
+Odor labels 50
+
+106 shared non-empty Bemis-Murchko scaffolds across splits. 
+
